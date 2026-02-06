@@ -1,33 +1,19 @@
 let temp = 20;
 
-const counterEl = document.getElementById("temp");
-
-function aggiornaStile() {
-  counterEl.textContent = temp;
-
-  
-  if (temp > 0) {
-    counterEl.style.color = "green";
-  } else if (temp < 0) {
-    counterEl.style.color = "red";
-  } else {
-    counterEl.style.color = "black";
-  }
-
-  
-  if (temp > 10) {
-    counterEl.style.fontWeight = "bold";
-  } else {
-    counterEl.style.fontWeight = "normal";
-  }
+function aggiornaDisplay() {
+    document.getElementById("temp").textContent = temp + " °C";
 }
 
-function incrementa() {
-  temp++;
-  aggiornaStile();
+function aumenta() {
+    if (temp < 40) {
+        temp++;
+        aggiornaDisplay();
+    }
 }
 
-function decrementa() {
-  temp--;
-  aggiornaStile();
+function diminuisci() {
+    if (temp > 0) {
+        temp--;
+        aggiornaDisplay();
+    }
 }
