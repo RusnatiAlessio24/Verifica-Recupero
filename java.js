@@ -1,8 +1,8 @@
 let temp = 20;
 
 const tempDiv = document.getElementById("temp");
-const btnPiu = document.getElementById("btnPiu");
-const btnMeno = document.getElementById("btnMeno");
+const btnPiu = document.getElementById("riscalda");
+const btnMeno = document.getElementById("raffredda");
 
 function aggiornaDisplay() {
     tempDiv.textContent = temp + " °C";
