@@ -1,19 +1,32 @@
 let temp = 20;
 
+const tempDiv = document.getElementById("temp");
+const btnPiu = document.getElementById("btnPiu");
+const btnMeno = document.getElementById("btnMeno");
+
 function aggiornaDisplay() {
-    document.getElementById("temp").textContent = temp + " °C";
+    tempDiv.textContent = temp + " °C";
+ 
+    if (temp > 30) {
+        tempDiv.style.color = "red";
+    } else if (temp < 10) {
+        tempDiv.style.color = "blue";
+    } else {
+        tempDiv.style.color = "black";
+    }
 }
 
-function aumenta() {
+btnPiu.addEventListener("click", () => {
     if (temp < 40) {
         temp++;
         aggiornaDisplay();
     }
-}
+});
 
-function diminuisci() {
+btnMeno.addEventListener("click", () => {
     if (temp > 0) {
         temp--;
         aggiornaDisplay();
     }
-}
+});
+aggiornaDisplay();
